@@ -19,7 +19,7 @@ From the boxplot we can see that Drugstore and mid-range price tiers have very c
 
 here is my figure:
 
-![caption](https://github.com/Ashley-108/My-data-set-project/blob/main/pdp1.png) ![caption](https://github.com/Ashley-108/My-data-set-project/blob/main/pdp3.png)
+![caption](https://github.com/Ashley-108/My-data-set-project/blob/main/pdp1.png) (https://github.com/Ashley-108/My-data-set-project/blob/main/pdp3.png)
 
 
 
