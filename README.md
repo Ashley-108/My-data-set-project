@@ -17,7 +17,7 @@ From the boxplot we can see that Drugstore and mid-range price tiers have very c
 ![caption](https://github.com/Ashley-108/My-data-set-project/blob/main/pdp6.png)
 
 
-here is my figure:
+I created a scatterplot with 
 <table>
   <tr>
     <td>
