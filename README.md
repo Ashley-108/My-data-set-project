@@ -31,7 +31,7 @@ here is my figure:
     
   
 
-![caption](https://github.com/Ashley-108/My-data-set-project/blob/main/pdp1.png) ![caption](https://github.com/Ashley-108/My-data-set-project/blob/main/pdp3.png)
+
 
 
 
