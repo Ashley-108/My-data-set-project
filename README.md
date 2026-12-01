@@ -9,7 +9,7 @@ In order to carry out the analysis below, I found two datasets on Kaggle and I s
 
 ## Exploratory Analysis and Visualizations
 
-Figure:
+From the first image we are able to see that more expensive foundations don't necessarily receive higher ratings. There are some products from the drugstore and mid-range tiers that can rival the ratings from the high-end tier. Also, we can see that both the drugstore and mid-range tiers have a positive slope, which shows that as price increase the ratings also increase. However, the high-end tier seems to be relatively consistent but has a slight negative slope, which could indicate that as the foundation increases in price the ratings are starting to drop. 
 ![caption](https://github.com/Ashley-108/My-data-set-project/blob/main/pdp5.png)
 
 
