@@ -11,7 +11,7 @@ In order to carry out the analysis below, I found two datasets on Kaggle and I s
 
 Figure:
 
-![caption](https://github.com/Ashley-108/My-data-set-project/blob/main/pdp2.png)
+
 
 figure:
 ![caption](https://github.com/Ashley-108/My-data-set-project/blob/main/pdp4.png)
