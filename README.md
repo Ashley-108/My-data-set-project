@@ -10,11 +10,11 @@ In order to carry out the analysis below, I found two datasets on Kaggle and I s
 ## Exploratory Analysis and Visualizations
 
 Figure:
-
+![caption](https://github.com/Ashley-108/My-data-set-project/blob/main/pdp5.png)
 
 
 figure:
-![caption](https://github.com/Ashley-108/My-data-set-project/blob/main/pdp4.png)
+![caption](https://github.com/Ashley-108/My-data-set-project/blob/main/pdp6.png)
 
 
 here is my figure:
