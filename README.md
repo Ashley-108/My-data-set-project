@@ -13,6 +13,9 @@ Figure:
 
 ![caption](https://github.com/Ashley-108/My-data-set-project/blob/main/pdp2.png)
 
+figure:
+![caption](https://github.com/Ashley-108/My-data-set-project/blob/main/pdp4.png)
+
 
 here is my figure:
 
