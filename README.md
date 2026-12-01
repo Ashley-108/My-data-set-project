@@ -10,7 +10,7 @@ In order to carry out the analysis below, I found two datasets on Kaggle and I s
 ## Exploratory Analysis and Visualizations
 
 From the scatterplot, we can see that more expensive foundations don't necessarily receive higher ratings. Some products from the drugstore and mid-range tiers have ratings comparable to those of the high-end foundations. Also, we can see that both the drugstore and mid-range tiers have a slight positive slope, which suggests that ratings tend to increase as price increases. However, the high-end tier seems to be relatively consistent but has a slight negative relationship between price and rating, which suggests spending more on a foundation does not mean it will be higher rated product. This scatterplot shows that price does not have a strong relationship with ratings, since the products have comparable ratings in all three price tiers.
-![caption](https://github.com/Ashley-108/My-data-set-project/blob/main/pdp5.png)
+![caption](https://github.com/Ashley-108/My-data-set-project/blob/main/pdp7.png)
 
 
 From the boxplot we can see that Drugstore and mid-range price tiers have very close comparable ratings to each other, sticking to a median of about 4.1-4.2 while the high-end price tier has a higher median of approximately 4.4. There are also interesting outliers in this boxplot across the three price tiers. The outliers in the high-end tier can be unusually low, even lower than the median of drug store and mid-range tiers, while an outlier for the mid-range tier could be unusually higher, closer to 5.0 rating. This suggests that even though high-end foundations tend to have higher ratings, a higher price does not necessarily guarentee better ratings.
