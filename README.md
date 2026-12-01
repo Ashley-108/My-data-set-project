@@ -21,7 +21,7 @@ I created a scatterplot with
 <table>
   <tr>
     <td>
-      <img src="pdp1.png" width="400">
+      <img src="pdp8.png" width="400">
     </td>
     <td>
      <img src="pdp3.png" width="400">
