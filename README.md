@@ -5,7 +5,7 @@ I have always been interested in the skincare and beauty industry, so I was curi
 
 
 ## Data Processing
-
+In order to carry out the analysis below, I found two datasets on Kaggle and I selected certain columns that I would need and ignored columns that were unnecessary. Since the two datasets had a few of the same columns I wanted to combine them to show only the Price, Rating, Ingredients, and category and combine it into one data frame. Though they had the same information of each column, they had different names, so I had to rename the column to fit information from both datasets. Once the data frame was combined I removed the rows that were incomplete and had missing information. I then used the combined data frame to create 3 different price tiers: drugstore, mid-range, and high-end. The next step I took was to create a new variable, called has_hyal, which is identifying which products have hyaluronic acid and which don't. This allowed me to compare products with and without that ingredient to see whether or not it could influence the ratings. 
 
 Figure:
 
