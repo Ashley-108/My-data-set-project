@@ -1,4 +1,4 @@
-# Ashley-Personal-data-set-project
+# Ashley-Personal-Data-Set-Project
 
 ## Motivation
 I have always been interested in the skincare and beauty industry, so I was curious to explore whether there is a relationship between foundation prices and customer ratings across different price tiers. I wanted to investigate if high-end products receive higher ratings than the drugstore or mid-range products, specifically for "foundations". I was also interested in investigating whether hyaluronic acid is correlated with the price or rating of a foundation. This led me to search for a beauty product dataset on Kaggle, where I found the Sephora Dataset and "Luxxify: Ulta Makeup Reviews".
