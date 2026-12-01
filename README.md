@@ -6,11 +6,15 @@ I have always been interested in the skincare and beauty industry, so I was curi
 
 ## Data Processing
 
+
+Figure:
+
+![caption](https://github.com/Ashley-108/My-data-set-project/blob/main/pdp2.png)
+
+
 here is my figure:
 
 ![caption](https://github.com/Ashley-108/My-data-set-project/blob/main/pdp1.png)
 
 
-Figure:
 
-![caption](https://github.com/Ashley-108/My-data-set-project/blob/main/pdp2.png)
