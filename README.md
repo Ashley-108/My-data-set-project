@@ -20,11 +20,12 @@ From the boxplot we can see that Drugstore and mid-range price tiers have very c
 here is my figure:
 <table>
   <tr>
+    <td>
       <img src="pdp1.png" width="400">
     </td>
     <td>
      <img src="pdp3.png" width="400">
-  </tr>td>
+  </tr>
 </tr>
 </table>
     
