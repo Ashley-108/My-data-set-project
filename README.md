@@ -17,7 +17,7 @@ From the boxplot we can see that Drugstore and mid-range price tiers have very c
 ![caption](https://github.com/Ashley-108/My-data-set-project/blob/main/pdp6.png)
 
 
-I created a scatterplot with 
+I created a scatterplot with a linear regression line going through. From the scatter plot we can see that hyaluronic acid has no influence on either price or ratings. Hyaluronic acid was found in all price tiers and and had about the same slope from both groups. In the bar graph, we can see better that foundation without hyaluronic acid has slightly higher ratings, but overall they remain almost completely the same. 
 <table>
   <tr>
     <td>
